@@ -64,16 +64,6 @@ On the systems side I'm working through what an operating system actually does: 
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![Exploratory Analysis](https://img.shields.io/badge/Exploratory%20Analysis-555555?style=for-the-badge)
 
-### Systems & Concurrency <sub>(where the C goes)</sub>
-![POSIX](https://img.shields.io/badge/POSIX-2B2B2B?style=for-the-badge&logo=linux&logoColor=white)
-![fork(2) / exec(3) / pipe(2)](https://img.shields.io/badge/fork%282%29%20%2F%20exec%283%29%20%2F%20pipe%282%29-2B2B2B?style=for-the-badge)
-![pthreads](https://img.shields.io/badge/pthreads-2B2B2B?style=for-the-badge)
-![OpenMP](https://img.shields.io/badge/OpenMP-1F6F8B?style=for-the-badge)
-![PintOS](https://img.shields.io/badge/PintOS-555555?style=for-the-badge)
-![Scheduling (RM / EDF)](https://img.shields.io/badge/Scheduling%20%28RM%20%2F%20EDF%29-555555?style=for-the-badge)
-![Virtual Memory & TLB](https://img.shields.io/badge/Virtual%20Memory%20%26%20TLB-555555?style=for-the-badge)
-
-![raylib](https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)
 
 ### DevOps & CI/CD
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
