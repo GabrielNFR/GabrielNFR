@@ -7,11 +7,11 @@
 I'm Gabriel Neves Ferreira da Rocha, a software developer based in Recife, PE, Brazil and available for remote work. I build back-end systems and APIs, and I spend a lot of my time writing C to understand what the machine is actually doing underneath. Java and Spring Boot when the API needs structure, Python and Django when it needs to move, and C when it needs to own its own memory.
 
 ## What I'm Building
-**Heracles Tracker — workout & execution REST API**
+**[WorkBot](https://github.com/GabrielNFR/Workbot) - an Upwork job filter that reads e-mail, rules first, LLM second**
 
-A REST API for planning workouts and tracking their execution, built around Java 21, Spring Boot, Spring Security with JWT, PostgreSQL and Bean Validation, with a React and TypeScript front-end. Unit and integration tests with JUnit 5 and Mockito, containerized with Docker, shipped through a GitHub Actions CI/CD pipeline and documented with Swagger/OpenAPI.
+A personal job filter for Upwork alerts: it reads job alert e-mails over IMAP, gates them against a configurable requirements list, scores the survivors with an LLM and pushes only the ones worth spending Connects on to Telegram, with a direct link and a 👍/👎 feedback button. Every e-mail is stored compressed in SQLite together with the parser version, so a layout change can be reprocessed instead of losing history. The bot never touches the site itself, reading the mailbox is the only automatic path that keeps the account out of Upwork's automation policy.
 
-On the systems side I'm working through what an operating system actually does: a process orchestrator built on `fork`, `exec`, `waitpid`, `dup2` and `pipe` without ever invoking a shell, a real-time scheduler simulator, a demand-paging virtual memory manager, and the PintOS kernel.
+Rules run before the model, because they are cheap, deterministic and auditable: an hourly floor compared against the top of the range, a fixed floor, dealbreakers, a core-skill gate, verified payment and a proposal cap. Only the survivors reach the LLM, in batches of 8, through a chain of a pinned free model, the free router and finally the optional paid provider, which only runs when the free ones fail objectively. No third-party packages at all: `imaplib`, `email`, `html.parser`, `sqlite3`, `urllib` and `tomllib`, so it runs on any Python 3.11+ with no install step and no supply chain. 111 offline tests, plus a GitHub Actions matrix on Linux and Windows that replays the whole pipeline deterministically through `fake-run`.
 
 ### Languages <sub>(the ones I actually like using)</sub>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
